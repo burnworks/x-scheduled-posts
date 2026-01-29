@@ -1,0 +1,28 @@
+{
+  "name": "x-scheduled-posts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Schedule X (Twitter) posts and threads from YAML via GitHub Actions.",
+  "main": "src/index.js",
+  "license": "MIT",
+  "author": "burnworks",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/burnworks/x-scheduled-posts"
+  },
+  "keywords": [
+    "twitter",
+    "x-twitter",
+    "scheduled-posts"
+  ],
+  "scripts": {
+    "start": "node src/index.js",
+    "run": "node src/index.js --file data/tweets.yaml"
+  },
+  "dependencies": {
+    "luxon": "^3.7.2",
+    "mime-types": "^3.0.2",
+    "twitter-api-v2": "^1.29.0",
+    "yaml": "^2.8.2"
+  }
+}

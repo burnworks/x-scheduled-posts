@@ -1,0 +1,7 @@
+node_modules/
+logs/*
+state/*
+!logs/tweet-log.jsonl
+!state/post-history.json
+.env
+.DS_Store

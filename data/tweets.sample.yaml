@@ -1,0 +1,31 @@
+timezone: "Asia/Tokyo"
+
+tweets:
+  - number: 1
+    schedule_at: "2026-02-02T13:00"
+    text: |
+      予約投稿のテストです。
+      改行もそのまま反映されます。
+      https://example.com
+    images:
+      - path: "../assets/images/one.png"
+        alt: "画像の alt テキスト"
+      - path: "../assets/images/two.jpg"
+    thread:
+      - number: 2
+        schedule_at: "2026-02-02T13:20"
+        text: "「number: 1」に対する返信ポストとして投稿されます。"
+        thread:
+          - number: 3
+            text: |
+              「number: 2」に対する返信ポストとして投稿されます。
+              「schedule_at」が省略されているので、「number: 2」の日時指定を踏襲します
+              #hashtag
+            images:
+              - path: "../assets/images/three.png"
+                alt: "画像の alt テキスト"
+
+  - number: 4
+    schedule_at: "2026-02-03T09:30"
+    text: "別の予約投稿。"
+    video: "../assets/videos/demo.mp4"
